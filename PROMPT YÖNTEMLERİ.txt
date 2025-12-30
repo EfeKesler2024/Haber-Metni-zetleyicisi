@@ -1,0 +1,97 @@
+Farklı prompt yöntemleri, LLM’lerin çıktısını yönlendirmek için kullanılabilir. Modelden doğrudan cevap almak için talimatlar verilebilir, birkaç örnek göstererek doğru format öğretilir veya adım adım düşünmesi sağlanabilir. Bu yöntemler sayesinde modelin çıktıları daha doğru, tutarlı ve istenen şekilde elde edilebilir.
+Farklı prompt yöntemleri, AI Agent tasarlanırken de kullanılabilir. Structured output tasarımını desteklemek için farklı yöntemler kullanılabilir.
+Girdi ve çıkış kontrolü için oldukça pratik bir yapı sunar.
+Bazı prompt yöntemleri:
+
+
+Chain-of-Thought Prompting (Düşünce Zinciri)
+
+Amaç: Modelin adım adım düşünmesini sağlayarak karmaşık problemleri çözmesini desteklemek.
+
+Yöntem: Prompt’a “Adım adım düşün” talimatı eklenir.
+
+Örnek:
+
+Matematik sorusunu çöz: 17 + 26  
+Adım adım düşün ve sonucu yaz.
+
+
+
+
+*******************************************************************
+
+
+Few-Shot Prompting (Az Örnekli Öğretim)
+
+Amaç: Modeli belirli bir karakter, üslup veya role sokmak.
+
+Örnek:
+
+"Sen bir tarih profesörüsün. 19. yüzyıl Fransız tarihini açıklayabilir misin?"
+
+
+
+
+*******************************************************************
+
+
+
+
+Instruction + Constraints Prompting (Talimat + Kısıtlar)
+
+Amaç: Modelin üretimini sınırlamak veya biçimlendirmek.
+
+Örnek:
+
+"Bu metni 3 cümleyle özetle. Cümleler 15 kelimeden uzun olmasın. Sadece düz yazı kullan."
+
+
+
+*******************************************************************
+
+
+Iterative Prompting (Yinelenen veya Adım Adım Prompt)
+
+Amaç: Modeli adım adım yönlendirip ara çıktı alarak nihai çıktıyı üretmek.
+
+Örnek:
+
+Metni paragraflara ayır.
+
+Her paragrafı özetle.
+
+Parçaları birleştirerek genel özet oluştur.
+
+
+*********************************************
+
+
+Prompt + Tool Use / Function Calling
+
+Amaç: LLM’in bir API veya fonksiyon çağırmasını sağlamak.
+
+Örnek:
+
+"Bu şehirde hava durumu API’sini kullanarak 3 günlük tahmini ver."
+
+
+
+
+***************************************************************
+
+
+Few-Shot Prompting (Az Örnekli Öğretim)
+
+Amaç: Modele birkaç örnek göstererek istenen formatı ve davranışı öğretmek.
+
+Yöntem: Prompt içine giriş-çıkış örnekleri eklenir.
+
+Örnek: 
+
+Örnek 1:
+Girdi: "Merkez Bankası, faiz oranlarını %14'ten %16'ya yükseltti."
+Çıktı: "Merkez Bankası faizleri %16'ya çıkardı."
+
+Örnek 2:
+Girdi: "Borsa İstanbul'da BIST 100 endeksi güne %1,2 artışla başladı."
+Çıktı: "BIST 100 endeksi güne %1,2 artışla başladı."
